@@ -1,3 +1,6 @@
+---
+title: The RailCore Story
+---
 ### The story of how the RailCore II came to be
 [Posted by Tony Akens on Facebook on 22 December 2018](https://www.facebook.com/groups/RailCore/permalink/2236847056601041/)
 

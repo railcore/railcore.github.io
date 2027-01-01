@@ -1,3 +1,6 @@
+---
+title: FTP and SD Card Backup
+---
 ### Enable FTP and backup your SDcard
 
 1. Enable FTP - add `M586 P1 S1` to your `config.g` ([M586 reference](https://docs.duet3d.com/User_manual/Reference/Gcodes#m586-configure-network-protocols)). You can also set a password with `M551` (the RailCore configs have it commented out near the top of `config.g`).

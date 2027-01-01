@@ -1,5 +1,5 @@
 ---
-title: RailCore II 3D Printer
+title: Side Panels
 ---
 
 The side panels are usually milled from HDPE with a thickness of 6.35mm (6mm works as well and might be easier to source in some countries)
