@@ -5,7 +5,7 @@ RailCore® is a family of [Core-XY based Reprap 3D printers](https://reprap.org/
 
 |RailCore II 300ZL|RailCore II 300ZLT|RailCore Mini|
 |-|-|-|
-|<img src="images/zl-homepage.png" width="400">|<img src="images/zlt-homepage.png" width="400">|<img src="images/mini-homepage.png" width="400">|
+|<img src="images/zl-homepage.png" width="400" alt="RailCore II 300ZL printer">|<img src="images/zlt-homepage.png" width="400" alt="RailCore II 300ZLT printer">|<img src="images/mini-homepage.png" width="400" alt="RailCore Mini printer">|
 
 
 ## Table of RailCore II Versions

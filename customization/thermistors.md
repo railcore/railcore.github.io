@@ -1,3 +1,6 @@
+---
+title: Adding More Thermistors
+---
 # Adding More Thermistors
 
 ## Default pair

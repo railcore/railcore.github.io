@@ -1,3 +1,6 @@
+---
+title: Optimized Homing
+---
 Standard macros such as homeall and a multiple truelevel are slow for several reasons
 
 * probe speed and height are pretty large when doing repeated levelling

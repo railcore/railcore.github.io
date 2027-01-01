@@ -1,3 +1,6 @@
+---
+title: Duet Electronics
+---
 The documentation for the Duet series of 3D printer controller electronics is at [docs.duet3d.com](https://docs.duet3d.com/). 
 Wiring diagrams are at [Duet wiring](https://docs.duet3d.com/Duet3D_hardware/Duet_2_family/Duet_2_WiFi_Ethernet_Hardware_Overview#wiring-diagram) and [Duex wiring](https://docs.duet3d.com/Duet3D_hardware/Duet_2_family/DueX2_and_DueX5#wiring-diagram)
 
